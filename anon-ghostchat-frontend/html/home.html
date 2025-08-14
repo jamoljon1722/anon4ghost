@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/main.css" />
+    <title>AnonGhost4hat</title>
+</head>
+<body>
+    <header>
+        <video autoplay muted loop playsinline preload="none">
+            <source src="../bg/converted.mp4" type="video/mp4" />
+        </video>
+        
+        <div class="nav-bar">
+            <h1>AnonGhost4hat</h1>
+            <ul>
+                <li><a href="#">OTHER</a></li>
+                <li><a href="../html/history-chats.html">HISTORY</a></li>
+                <li><a href="#" onclick="createChat()">CREATE-CHAT</a></li>
+                <li><a href="../html/join.html" target="_blank">JOIN-CHAT</a></li>
+                
+                <li id="username-display" class="username-display"></li>
+                <li><button id="logout-btn" class="logout-button">LOGOUT</button></li>
+            </ul>
+        </div>
+        
+        <div class="music-player">
+            <div class="music-info">
+                <div class="scrolling-text" id="track-name">Loading...</div>
+            </div>
+            <div class="controls">
+                <button id="prevBtn" class="icon-btn">
+                    <img src="../icons/prev.svg" alt="Prev" />
+                </button>
+                
+                <button id="playPauseBtn" class="icon-btn">
+                    <img id="playPauseIcon" src="../icons/play.svg" alt="Play" />
+                </button>
+                
+                <button id="nextBtn" class="icon-btn">
+                    <img src="../icons/next.svg" alt="Next" />
+                </button>
+            </div>
+            <audio id="audio-player"></audio>
+        </div>
+    </header>
+    
+    
+    <script src="../js/main.js"></script>
+    <script src="../js/music_player.js"></script>
+    <script src="../js/create-chat.js"></script>
+</body>
+</html>

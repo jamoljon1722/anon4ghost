@@ -1,0 +1,174 @@
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+header {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+header video {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+}
+
+.nav-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  position: relative;
+  z-index: 1;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.nav-bar h1 {
+  color: #fff;
+}
+
+.nav-bar ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-bar ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  position: relative;
+}
+
+.nav-bar ul li a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #1db954;
+  transition: width 0.3s ease;
+}
+
+.nav-bar ul li a:hover::after {
+  width: 100%;
+}
+
+.music-player {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 0, 0, 0.4); /* shaffof qora fon */
+  color: white;
+  padding: 20px;
+  border-radius: 16px;
+  width: 360px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+  text-align: center;
+  backdrop-filter: blur(8px); /* zamonaviy blur effekt */
+}
+
+.music-info {
+  overflow: hidden;
+  white-space: nowrap;
+  margin-bottom: 12px;
+}
+
+.scrolling-text {
+  display: inline-block;
+  padding-left: 100%;
+  animation: scroll-left 10s linear infinite;
+  color: #1db954;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+@keyframes scroll-left {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-100%); }
+}
+
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  align-items: center;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  transition: transform 0.2s ease;
+}
+
+.icon-btn img {
+  width: 28px;
+  height: 28px;
+  filter: brightness(0) invert(1); /* qora -> oq */
+  transition: transform 0.2s ease, filter 0.3s ease;
+}
+
+.icon-btn:hover {
+  transform: scale(1.2);
+  filter: brightness(0) invert(1) drop-shadow(0 0 5px #1db954);
+}
+
+.custom-alert {
+  position: fixed;
+  top: 100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0, 255, 153, 0.1);
+  border: 1px solid #00ff99;
+  color: #00ff99;
+  padding: 16px 24px;
+  border-radius: 12px;
+  z-index: 9999;
+  font-size: 16px;
+  max-width: 80%;
+  text-align: center;
+  backdrop-filter: blur(6px);
+}
+
+.close-alert {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  color: #ff6666;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.username-display {
+  color: #00ff99;
+  font-weight: bold;
+  margin-left: 20px;
+  text-shadow: 0 0 5px #00ff99;
+}
+
+.logout-button {
+  background-color: #ff1e1e;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.logout-button:hover {
+  background-color: #cc0000;
+  transform: scale(1.05);
+}

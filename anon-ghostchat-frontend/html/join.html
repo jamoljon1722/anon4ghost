@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Join Chat - AnonGhost</title>
+    <link rel="stylesheet" href="/css/join.css">
+    <script defer src="/js/join.js"></script>
+</head>
+<body>
+    
+    <style>
+        body {
+            background-color: black;
+            color: #00ff99;
+            font-family: 'Consolas', monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        
+        .join-container {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid #1db954;
+            text-align: center;
+        }
+        
+        input {
+            padding: 10px;
+            border: 1px solid #00ff99;
+            background-color: black;
+            color: #00ff99;
+            margin-top: 20px;
+            width: 80%;
+        }
+        
+        button {
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #1db954;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+    </style>
+    <div class="join-container">
+        <h1>Join Chat</h1>
+        <input type="text" id="chatCodeInput" placeholder="Enter chat code">
+        <button onclick="joinChat()">Join</button>
+        <p id="error-message" style="color: red;"></p>
+    </div>
+
+
+    <script src="../js/joinChat.js"></script>
+</body>
+</html>
